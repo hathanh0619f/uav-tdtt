@@ -9,7 +9,7 @@ if not exist ".venv\Scripts\python.exe" (
 if errorlevel 1 goto fail
 ".venv\Scripts\python.exe" -B -c "import main_app,studio_tools,gl_renderer_3d"
 if errorlevel 1 goto fail
-echo ok > ".venv\skybloom-ready"
+echo ok > ".venv\uav-ready"
 echo Cai dat thanh cong. Mo Chay_App_UAV.bat de bat dau.
 pause
 exit /b 0

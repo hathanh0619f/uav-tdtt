@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-settings_dialog.py — Hộp thoại Cài đặt chuẩn game cho SKYBLOOM 3D.
+settings_dialog.py — Hộp thoại Cài đặt chuẩn game cho CODE UAV TO PASS.
 Lưu trữ cục bộ 100% offline tại user_settings.json (không gửi dữ liệu ra ngoài).
 4 nhóm: Chung & Hiển thị • Âm thanh • Tài khoản & Riêng tư • Điều khoản & Thông tin.
 """
@@ -43,7 +43,7 @@ DEFAULT_SETTINGS = {
     "closed_loop_sensors": False,
     "gamepad_enabled": True,
     "sitl_enabled": False,
-    "pilot_name": "Phi công Skybloom",
+    "pilot_name": "Phi công UAV",
     "save_local_logs": True,
 }
 
@@ -59,7 +59,7 @@ _SKY_CHOICES = [
 
 _LABELS = {
     "vi": {
-        "title": "Cài đặt — SKYBLOOM 3D",
+        "title": "Cài đặt — CODE UAV TO PASS",
         "nav": ["Chung & Hiển thị", "Âm thanh", "Điều khiển & Mô phỏng", "Tài khoản & Riêng tư", "Điều khoản & Thông tin"],
         "sky_lbl": "Bầu trời (tách riêng khỏi Thời tiết)",
         "sky_hint": "Mặc định tự động theo giờ máy: 05–11h Bình minh • 12–17h Hoàng hôn • 18–04h Đêm.",
@@ -81,7 +81,7 @@ _LABELS = {
         "clear_ok": "Đã xóa các bản ghi cục bộ và đưa cài đặt về mặc định.",
         "terms_title": "Điều khoản sử dụng & Thông tin đồ án",
         "terms_body": (
-            "<b>1. Mục đích học tập:</b> SKYBLOOM 3D là mô phỏng phát triển & điều khiển Drone/UAV phục vụ "
+            "<b>1. Mục đích học tập:</b> CODE UAV TO PASS là mô phỏng phát triển & điều khiển Drone/UAV phục vụ "
             "đồ án cuối kì bằng Python thuần (PyQt6 + OpenGL + QPainter + NumPy).<br><br>"
             "<b>2. An toàn bay thực tế:</b> Thông số TWR, dòng xả LiPo, góc nghiêng gió và mưa bão chỉ mang tính "
             "mô phỏng giáo dục, không thay thế kiểm định khí động học hoặc quy định bay ngoài thực địa.<br><br>"
@@ -96,7 +96,7 @@ _LABELS = {
         "close_btn": "Hoàn tất",
     },
     "en": {
-        "title": "Settings — SKYBLOOM 3D",
+        "title": "Settings — CODE UAV TO PASS",
         "nav": ["General & Display", "Audio", "Controls & Sim", "Account & Privacy", "Terms & Info"],
         "sky_lbl": "Sky Preset (separate from Weather)",
         "sky_hint": "Defaults to PC clock: 05–11 Dawn • 12–17 Sunset • 18–04 Firefly Night.",
@@ -117,7 +117,7 @@ _LABELS = {
         "clear_ok": "Cleared local logs and restored default settings.",
         "terms_title": "Terms of Use & Project Info",
         "terms_body": (
-            "<b>1. Educational Purpose:</b> SKYBLOOM 3D is a pure Python UAV/Drone engineering & flight simulator "
+            "<b>1. Educational Purpose:</b> CODE UAV TO PASS is a pure Python UAV/Drone engineering & flight simulator "
             "(PyQt6 + OpenGL + QPainter + NumPy).<br><br>"
             "<b>2. Real-World Safety:</b> Physics for TWR, LiPo voltage sag, wind, rain, and tornado vortex are "
             "for educational simulation and do not replace certified flight testing or local regulations.<br><br>"
@@ -613,7 +613,7 @@ class GuideDialog(QDialog):
         vl.setContentsMargins(24, 20, 24, 18)
         vl.setSpacing(12)
 
-        tag = QLabel("SKYBLOOM 3D  •  CAMPAIGN GUIDE" if en else "SKYBLOOM 3D  •  HƯỚNG DẪN CHIẾN DỊCH")
+        tag = QLabel("CODE UAV TO PASS  •  CAMPAIGN GUIDE" if en else "CODE UAV TO PASS  •  HƯỚNG DẪN CHIẾN DỊCH")
         tag.setStyleSheet(f"color:{THEME['amber']};font-size:11px;font-weight:700;letter-spacing:1.2px;")
         vl.addWidget(tag)
 

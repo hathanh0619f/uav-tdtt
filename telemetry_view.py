@@ -169,7 +169,7 @@ class Monitor(QWidget):
 
     def set_language(self,lang):
         en=(lang=="en")
-        self.setWindowTitle("SKYBLOOM • Live Telemetry Monitor" if en else "SKYBLOOM • Theo dõi trực tiếp")
+        self.setWindowTitle("CODE UAV TO PASS • Live Telemetry Monitor" if en else "CODE UAV TO PASS • Theo dõi trực tiếp")
         self.lbl_info.setText(
             "Live telemetry · Scroll to zoom, hover to inspect · Close window to return"
             if en else

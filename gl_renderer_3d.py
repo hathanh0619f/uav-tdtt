@@ -2968,11 +2968,11 @@ class _HudPainting:
             p.setPen(QColor(color))
             p.drawText(QRectF(x,y,width,height),left,caption)
         draw_vector_icon(p,"drone",QRectF(hx0,24,32,32),QColor("#85f4e1"),stroke=1.9)
-        label(hx0+46,22,360,36,"SKYBLOOM    /    UAV STUDIO",13,"#eaeeff",spacing=2)
+        label(hx0+46,22,460,36,"CODE UAV TO PASS    /    UAV STUDIO",13,"#eaeeff",spacing=2)
         p.fillRect(QRectF(hx0,hy0+16,36,3),QColor("#ffbe57"))
         label(hx0+50,hy0,460,34,"PYTHON FLIGHT SIMULATOR" if en else "MÔ PHỎNG BAY  /  PYTHON",14,"#94ffeb",spacing=2)
-        size=min(108,w*.068)
-        label(hx0-4,hy0+32,w*.56,130,"SKYBLOOM",size,"#fff7e8",QFont.Weight.Black,-2)
+        size=min(64,w*.044)
+        label(hx0-4,hy0+32,w*.72,130,"CODE UAV TO PASS",size,"#fff7e8",QFont.Weight.Black,-1)
         label(hx0,hy0+164,520,30,"Guided 6-step UAV mission & physics studio." if en else "Lộ trình 6 bước thiết kế, bay & phân tích UAV.",19,"#f8fafc",QFont.Weight.DemiBold)
         label(hx0,hy0+198,520,26,"Select Mission → Map → Weather → Build → Fly → Blackbox" if en else "Nhiệm vụ → Địa hình → Thời tiết → Xưởng 3D → Bay → Hộp đen",13,"#94ffeb",QFont.Weight.Normal)
 
@@ -3853,7 +3853,7 @@ class _FlightHudOverlay(QWidget,_HudPainting):
             self._render_overlay(False)
 
 class FlightGLWidget(QWidget):
-    """Không gian bay 3D phần cứng + 5 góc camera + Trauma Shake + SKYBLOOM HUD."""
+    """Không gian bay 3D phần cứng + 5 góc camera + Trauma Shake + CODE UAV TO PASS HUD."""
 
     sticksChanged = pyqtSignal(float, float, float, float)
     yawSteered = pyqtSignal(float)

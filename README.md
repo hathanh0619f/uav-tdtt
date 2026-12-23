@@ -1,4 +1,4 @@
-# SKYBLOOM 3D — Python UAV / Drone Engineering & Flight Control Studio
+# CODE UAV TO PASS — Python UAV / Drone Engineering & Flight Control Studio
 
 Ứng dụng thiết kế, mô phỏng vật lý và điều khiển UAV/Drone 3D viết **100% bằng Python thuần** (`PyQt6`, `OpenGL / GLSL 1.20`, `NumPy`, `QPainter`, `QtMultimedia`, `ctypes` XInput, `socket/struct`), hoạt động hoàn toàn **Offline** và hỗ trợ **song ngữ Tiếng Việt / English**.
 

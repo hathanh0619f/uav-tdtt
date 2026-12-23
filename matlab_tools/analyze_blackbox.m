@@ -1,10 +1,10 @@
-% analyze_blackbox.m — Script MATLAB Online / Desktop doc file CSV 11 cot tu SKYBLOOM 3D
+% analyze_blackbox.m — Script MATLAB Online / Desktop doc file CSV 24 cot tu CODE UAV TO PASS
 % Cach dung: Mo file nay trong MATLAB, sua duong dan csvFile va bam Run.
 
 clear; clc; close all;
 
 % Chon file flight_log_*.csv vua xuat tu nut "Xuat CSV" trong Hop den
-[fname, fpath] = uigetfile('*.csv', 'Chon file Blackbox CSV tu SKYBLOOM 3D');
+[fname, fpath] = uigetfile('*.csv', 'Chon file Blackbox CSV tu CODE UAV TO PASS');
 if isequal(fname, 0)
     disp('Da huy chon file.');
     return;
@@ -24,7 +24,7 @@ else
 end
 v_cell = T.voltage_v ./ cells;
 
-figure('Name', ['SKYBLOOM 3D Blackbox - ' fname], 'Color', 'w', 'Position', [100 100 1050 640]);
+figure('Name', ['CODE UAV TO PASS Blackbox - ' fname], 'Color', 'w', 'Position', [100 100 1050 640]);
 
 subplot(3, 1, 1);
 plot(t, T.target_alt_m, '--', 'Color', [0.45 0.50 0.60], 'LineWidth', 1.4); hold on;

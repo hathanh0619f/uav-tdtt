@@ -204,7 +204,7 @@ class FlightReplayDialog(QDialog):
         en = (language == "en")
         self.idx = 0
         self.playing = False
-        self.setWindowTitle(f"SKYBLOOM  /  {'Flight Replay' if en else 'Phát lại chuyến bay'} — {title_label}")
+        self.setWindowTitle(f"CODE UAV TO PASS  /  {'Flight Replay' if en else 'Phát lại chuyến bay'} — {title_label}")
         self.resize(980, 520)
         self.setStyleSheet(f"QDialog{{background:{THEME['bg_deep']};color:{THEME['text_primary']};}}")
 

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
-Example external Python SITL autopilot client for SKYBLOOM 3D.
-Run SKYBLOOM -> Settings (or Lab) -> enable SITL UDP Bridge, then run:
+Example external Python SITL autopilot client for CODE UAV TO PASS.
+Run CODE UAV TO PASS -> Settings (or Lab) -> enable SITL UDP Bridge, then run:
     python examples/python_sitl_client.py
 Uses only Python standard library sockets.
 """
@@ -33,7 +33,7 @@ def main():
                 tel = json.loads(data.decode("utf-8"))
                 print(f"RX <- mode={tel['mode']} pos=({tel['x_m']:.1f}, {tel['y_m']:.1f}, {tel['z_m']:.1f}m) soc={tel['soc_pct']}%")
             except socket.timeout:
-                print("Waiting for SKYBLOOM telemetry on 127.0.0.1:14552...")
+                print("Waiting for CODE UAV TO PASS telemetry on 127.0.0.1:14552...")
         send_cmd(tx, {"cmd": "GOTO", "x": 340.0, "y": 225.0, "alt": 20.0})
         time.sleep(3.0)
         send_cmd(tx, {"cmd": "RTL"})

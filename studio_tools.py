@@ -137,19 +137,19 @@ def command(w,action):
     en = (getattr(w, "settings", {}).get("language") == "en")
     try:
         if action=="save":
-            path,_=QFileDialog.getSaveFileName(w,"Save Configuration" if en else "Lưu cấu hình","UAV.sky.json","Skybloom (*.json)")
+            path,_=QFileDialog.getSaveFileName(w,"Save Configuration" if en else "Lưu cấu hình","UAV.config.json","CODE UAV TO PASS (*.json)")
             if path:
                 write_project(path,snapshot(w))
             return
         if action=="open":
             if w.sim.armed:
                 raise ValueError("Land and disarm before opening a project." if en else "Hãy hạ cánh trước khi mở dự án.")
-            path,_=QFileDialog.getOpenFileName(w,"Open Configuration" if en else "Mở cấu hình","","Skybloom (*.json)")
+            path,_=QFileDialog.getOpenFileName(w,"Open Configuration" if en else "Mở cấu hình","","CODE UAV TO PASS (*.json)")
             if path:
                 restore(w,read_project(path))
             return
         dlg=QDialog(w)
-        dlg.setWindowTitle("SKYBLOOM • F1 Guide   /   F2 Diagnostics" if en else "SKYBLOOM • F1 Hướng dẫn   /   F2 Chẩn đoán")
+        dlg.setWindowTitle("CODE UAV TO PASS • F1 Guide   /   F2 Diagnostics" if en else "CODE UAV TO PASS • F1 Hướng dẫn   /   F2 Chẩn đoán")
         dlg.resize(710,550)
         box=QVBoxLayout(dlg)
         view=QTextBrowser()
@@ -181,7 +181,7 @@ def command(w,action):
         dlg.exec()
         dlg.deleteLater()
     except (ValueError,OSError,RecursionError) as exc:
-        QMessageBox.warning(w,"SKYBLOOM",str(exc))
+        QMessageBox.warning(w,"CODE UAV TO PASS",str(exc))
     finally:
         w.last_frame=time.perf_counter()
         if active:

@@ -21,7 +21,7 @@ from PyQt6.QtWidgets import QSizePolicy, QWidget
 from catalog import FACE_STYLES, LIVERIES
 
 # ---------------------------------------------------------------------------
-# SKYBLOOM — Twilight-Cream & Mint-Aqua Storybook Palette (100% Pure Python)
+# CODE UAV TO PASS — Twilight-Cream & Mint-Aqua Palette (100% Pure Python)
 # ---------------------------------------------------------------------------
 THEME = {
     "bg_deep": "#081423",

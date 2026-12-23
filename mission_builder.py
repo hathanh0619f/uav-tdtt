@@ -309,7 +309,7 @@ class MissionBuilderDialog(QDialog):
         self.lang = "en" if language == "en" else "vi"
         en = (self.lang == "en")
         self.saved = load_saved_custom_missions()
-        self.setWindowTitle("SKYBLOOM  /  Custom Mission Builder" if en else "SKYBLOOM  /  Trình tạo nhiệm vụ tùy chỉnh")
+        self.setWindowTitle("CODE UAV TO PASS  /  Custom Mission Builder" if en else "CODE UAV TO PASS  /  Trình tạo nhiệm vụ tùy chỉnh")
         self.resize(900, 560)
         self.setStyleSheet(
             f"QDialog{{background:{THEME['bg_deep']};color:{THEME['text_primary']};}}"

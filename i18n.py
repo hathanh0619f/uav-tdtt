@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Bilingual VI/EN string dictionary & presentation translator for SKYBLOOM 3D."""
+"""Bilingual VI/EN string dictionary & presentation translator for CODE UAV TO PASS."""
 
 import re
 

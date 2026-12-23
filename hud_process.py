@@ -120,7 +120,7 @@ class Worker:
 
     def prepare(self):
         # Called on the same single-thread executor as render, not on Qt.
-        if self.failed or os.environ.get("SKYBLOOM_HUD_THREAD")=="1":
+        if self.failed or os.environ.get("CODE_UAV_HUD_THREAD")=="1":
             return
         try:
             self._start()
@@ -149,7 +149,7 @@ class Worker:
     def render(self,raster,snapshot,key,previous):
         if self.failed and perf_counter()>=self.retry_at:
             self.failed=False
-        if self.failed or os.environ.get("SKYBLOOM_HUD_THREAD")=="1":
+        if self.failed or os.environ.get("CODE_UAV_HUD_THREAD")=="1":
             return raster.render(snapshot,key,previous)
         from PyQt6.QtCore import QRectF
         from PyQt6.QtGui import QImage

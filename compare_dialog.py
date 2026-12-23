@@ -100,7 +100,7 @@ class CompareDialog(QDialog):
         self.on_apply_build = on_apply_build
         en = (language == "en") or (getattr(parent, "settings", {}).get("language") == "en")
         self._en = en
-        self.setWindowTitle("SKYBLOOM  /  Compare UAV Builds & Flight Logs" if en else "SKYBLOOM  /  So sánh Cấu hình UAV & Lịch sử Bay")
+        self.setWindowTitle("CODE UAV TO PASS  /  Compare UAV Builds & Flight Logs" if en else "CODE UAV TO PASS  /  So sánh Cấu hình UAV & Lịch sử Bay")
         self.resize(920, 560)
         self.setStyleSheet(f"QDialog{{background:{THEME['bg_deep']};color:{THEME['text_primary']};}}")
 

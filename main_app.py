@@ -742,7 +742,7 @@ class PyGCSMainWindow(QMainWindow):
 
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("SKYBLOOM 3D — Xưởng Chế Tạo & Bay Drone (100% Python + OpenGL)")
+        self.setWindowTitle("CODE UAV TO PASS — Xưởng Chế Tạo & Bay Drone (100% Python + OpenGL)")
         self.resize(1366, 780)
         self.setMinimumSize(960, 620)
 
@@ -826,7 +826,7 @@ class PyGCSMainWindow(QMainWindow):
         tb.setContentsMargins(10, 0, 10, 0)
         tb.setSpacing(4)
 
-        btn_brand = QPushButton("SKYBLOOM")
+        btn_brand = QPushButton("CODE UAV TO PASS")
         btn_brand.setFlat(True)
         btn_brand.setCursor(Qt.CursorShape.PointingHandCursor)
         btn_brand.setToolTip("Về Trang chủ 3D")
@@ -2277,7 +2277,7 @@ class PyGCSMainWindow(QMainWindow):
         w_lbl = wp.get("label_en", wp["label"]) if lang == "en" else wp["label"]
         mp = MAPS.get(self.map_id, MAPS["pine_valley"])
         m_lbl, _, _ = map_text(lang, self.map_id, (mp["label"], mp["badge"], mp["desc"]))
-        pilot = self.settings.get("pilot_name", "Skybloom Pilot" if lang == "en" else "Phi công Skybloom")
+        pilot = self.settings.get("pilot_name", "CODE UAV TO PASS Pilot" if lang == "en" else "Phi công UAV")
         mn_disp = mission_display(lang, self.mission_name)[0]
         self.lbl_bb_context.setText(f"{pilot}  •  {mn_disp}  •  {m_lbl}  •  {env_lbl}  •  {w_lbl}")
 
@@ -2784,7 +2784,7 @@ class PyGCSMainWindow(QMainWindow):
             out_p = os.path.join(self.log_dir, f"report_{stamp}.pdf")
             metrics = self.bb.analyze_flight(self.sim) if not self.cmb_bb_history.currentData() else analyze_records(recs, ctx)
             export_pdf_report(out_p, recs, metrics, ctx,
-                              pilot_name=self.settings.get("pilot_name", "Skybloom Pilot" if en else "Phi công Skybloom"),
+                              pilot_name=self.settings.get("pilot_name", "CODE UAV TO PASS Pilot" if en else "Phi công UAV"),
                               language=lang)
             QMessageBox.information(self, "Export PDF Report" if en else "Xuất báo cáo PDF",
                                     f"Saved experimental PDF report to:\n{out_p}" if en else f"Đã lưu báo cáo thực nghiệm PDF tại:\n{out_p}")
@@ -2810,7 +2810,7 @@ class PyGCSMainWindow(QMainWindow):
             out_p = os.path.join(self.log_dir, f"report_{stamp}.md")
             metrics = self.bb.analyze_flight(self.sim) if not self.cmb_bb_history.currentData() else analyze_records(recs, ctx)
             export_markdown_report(out_p, recs, metrics, ctx,
-                                   pilot_name=self.settings.get("pilot_name", "Skybloom Pilot" if en else "Phi công Skybloom"),
+                                   pilot_name=self.settings.get("pilot_name", "CODE UAV TO PASS Pilot" if en else "Phi công UAV"),
                                    language=lang)
             QMessageBox.information(self, "Export Markdown Report" if en else "Xuất báo cáo Markdown",
                                     f"Saved Markdown report to:\n{out_p}" if en else f"Đã lưu báo cáo Markdown tại:\n{out_p}")

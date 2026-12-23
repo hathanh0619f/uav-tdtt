@@ -9,6 +9,6 @@
   "closed_loop_sensors": false,
   "gamepad_enabled": true,
   "sitl_enabled": false,
-  "pilot_name": "Phi công Skybloom",
+  "pilot_name": "Phi công UAV",
   "save_local_logs": true
 }

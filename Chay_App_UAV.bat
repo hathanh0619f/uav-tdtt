@@ -1,7 +1,7 @@
 @echo off
 title PyGCS & UAV Sizing Studio
 cd /d "%~dp0"
-if exist ".venv\skybloom-ready" (
+if exist ".venv\uav-ready" (
     ".venv\Scripts\python.exe" main_app.py
 ) else (
     python main_app.py

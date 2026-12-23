@@ -198,7 +198,7 @@ class StudioTests(unittest.TestCase):
             with open(path,"rb") as file:
                 doc=PdfReader(file)
                 self.assertGreater(len(doc.pages),0)
-                self.assertIn("SKYBLOOM",doc.pages[0].extract_text())
+                self.assertIn("CODE UAV TO PASS"," ".join(doc.pages[0].extract_text().split()))
 
     def test_local_bridge(self):
         import socket

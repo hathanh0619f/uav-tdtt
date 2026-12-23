@@ -174,7 +174,7 @@ class Lab(QDialog):
         self.w=w
         en = (getattr(w, "settings", {}).get("language") == "en")
         self._en = en
-        self.setWindowTitle("SKYBLOOM    /    Flight Lab" if en else "SKYBLOOM    /    Phòng thực hành")
+        self.setWindowTitle("CODE UAV TO PASS  /  Flight Lab" if en else "CODE UAV TO PASS  /  Phòng thực hành")
         self.resize(840,610)
         tabs=QTabWidget()
         QVBoxLayout(self).addWidget(tabs)

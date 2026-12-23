@@ -1,4 +1,4 @@
-"""Independent loopback example for SKYBLOOM. Default mode only reads."""
+"""Independent loopback example for CODE UAV TO PASS. Default mode only reads."""
 import argparse
 import json
 import socket

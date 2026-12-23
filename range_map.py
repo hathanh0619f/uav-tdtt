@@ -242,7 +242,7 @@ class MapPlannerDialog(QDialog):
         self.win = win
         en = (getattr(win, "settings", {}).get("language") == "en")
         self._en = en
-        self.setWindowTitle("SKYBLOOM  /  2D Tactical Map & A* Planner (m)" if en else "SKYBLOOM  /  Bản đồ 2D & Lập kế hoạch đường bay (mét)")
+        self.setWindowTitle("CODE UAV TO PASS  /  2D Tactical Map & A* Planner (m)" if en else "CODE UAV TO PASS  /  Bản đồ 2D & Lập kế hoạch đường bay (mét)")
         self.resize(820, 580)
         vl = QVBoxLayout(self)
         vl.setContentsMargins(14, 12, 14, 12)
