@@ -1625,10 +1625,20 @@ class PyGCSMainWindow(QMainWindow):
         vl.addLayout(hdr)
         vl.addWidget(self._make_step_bar(3))
 
-        grid = QGridLayout()
-        grid.setSpacing(14)
+        body_row = QHBoxLayout()
+        body_row.setSpacing(14)
+
+        scroll = QScrollArea()
+        scroll.setWidgetResizable(True)
+        scroll.setFrameShape(QFrame.Shape.NoFrame)
+        scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAlwaysOff)
+        scroll.setStyleSheet("QScrollArea{background:transparent;border:none;} QScrollArea > QWidget > QWidget{background:transparent;}")
+        grid_host = QWidget()
+        grid = QGridLayout(grid_host)
+        grid.setContentsMargins(0, 0, 4, 0)
+        grid.setSpacing(12)
         for column in range(3):
-            grid.setColumnStretch(column,1)
+            grid.setColumnStretch(column, 1)
         self._mission_cards = {}
         self._mission_sel_badges = {}
         self._mission_card_labels = {}
@@ -1658,8 +1668,11 @@ class PyGCSMainWindow(QMainWindow):
             sel_b.setVisible(mname == self.mission_name)
             top_r.addWidget(sel_b, 0, Qt.AlignmentFlag.AlignTop)
             cl.addLayout(top_r)
-            photo=QPixmap(os.path.join(os.path.dirname(__file__),"previews",mdata["id"]+".jpg"))
-            cl.addWidget(_ScenePreview(photo,.61),1)
+            prev_dir = os.path.join(os.path.dirname(__file__), "previews")
+            photo = QPixmap(os.path.join(prev_dir, mdata["id"] + ".jpg"))
+            if photo.isNull():
+                photo = QPixmap(os.path.join(prev_dir, mdata.get("default_map", "urban_grid") + ".jpg"))
+            cl.addWidget(_ScenePreview(photo, .61), 1)
 
             meta = (
                 f"Tải: {payload_type_display('vi', mdata['required_payload'])}"
@@ -1681,10 +1694,13 @@ class PyGCSMainWindow(QMainWindow):
             self._mission_sel_badges[mname] = sel_b
             self._mission_card_labels[mname] = (lbl_n, lbl_meta, lbl_brief)
 
-        # Ô thứ 6 cân đối lưới 3×2: Gợi ý kỹ thuật chọn trình tự hợp lý
+        scroll.setWidget(grid_host)
+        body_row.addWidget(scroll, 1)
+
+        # Panel riêng bên phải: Sơ đồ Thứ tự mục tiêu (không bao giờ đè lên thẻ nhiệm vụ tùy chỉnh)
         tip_card = QFrame()
-        tip_card.setMaximumHeight(440)
-        tip_card.setMinimumHeight(158)
+        tip_card.setMinimumWidth(260)
+        tip_card.setMaximumWidth(320)
         tip_card.setStyleSheet(
             f"QFrame{{background:rgba(20, 24, 42, 165);border:1px dashed {THEME['border_mid']};border-radius:12px;}}"
             "QLabel{background:transparent;border:none;}"
@@ -1704,15 +1720,15 @@ class PyGCSMainWindow(QMainWindow):
         tl_c.addLayout(th)
         self.route_diagram = _MissionDiagram()
         self.route_diagram.mission = MISSIONS[self.mission_name]
-        tl_c.addWidget(self.route_diagram,1)
+        tl_c.addWidget(self.route_diagram, 1)
         td = QLabel("H là điểm xuất phát. Các số cho biết thứ tự mục tiêu, đường nối chỉ mang tính minh họa.")
         td.setWordWrap(True)
         td.setStyleSheet(f"color:{THEME['text_secondary']};font-size:12px;")
         self.lbl_wiz_m_route_desc = td
         tl_c.addWidget(td)
-        grid.addWidget(tip_card, 1, 2)
+        body_row.addWidget(tip_card, 0)
 
-        vl.addLayout(grid, 1)
+        vl.addLayout(body_row, 1)
 
         foot = QHBoxLayout()
         btn_home = QPushButton("← Trang chủ")
