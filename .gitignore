@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+blackbox_logs/flight_log_*
+.DS_Store
+Thumbs.db

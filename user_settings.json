@@ -1,0 +1,14 @@
+{
+  "sky_mode": "auto",
+  "brightness_pct": 100,
+  "language": "vi",
+  "sound_enabled": true,
+  "volume_pct": 80,
+  "rotor_audio_enabled": true,
+  "sensor_noise_enabled": true,
+  "closed_loop_sensors": false,
+  "gamepad_enabled": true,
+  "sitl_enabled": false,
+  "pilot_name": "Phi công Skybloom",
+  "save_local_logs": true
+}

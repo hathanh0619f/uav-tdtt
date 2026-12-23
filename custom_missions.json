@@ -1,0 +1,70 @@
+{
+  "Nhiệm vụ tùy chỉnh 1": {
+    "id": "custom_92093",
+    "default_map": "urban_grid",
+    "required_payload": "camera",
+    "home": [
+      65.0,
+      375.0
+    ],
+    "geofence": [
+      25.0,
+      25.0,
+      575.0,
+      425.0
+    ],
+    "default_rtl_alt": 45.0,
+    "time_limit_s": 240.0,
+    "default_wind": [
+      2.5,
+      -1.0
+    ],
+    "nfz_zones": [],
+    "hills": [],
+    "targets": [
+      {
+        "name": "Điểm 1",
+        "x": 116.6,
+        "y": 120.6,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      },
+      {
+        "name": "Điểm 2",
+        "x": 369.1,
+        "y": 83.2,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      },
+      {
+        "name": "Điểm 3",
+        "x": 436.6,
+        "y": 218.2,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      },
+      {
+        "name": "Điểm 4",
+        "x": 411.7,
+        "y": 359.5,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      },
+      {
+        "name": "Điểm 5",
+        "x": 242.3,
+        "y": 358.5,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      },
+      {
+        "name": "Điểm 6",
+        "x": 58.4,
+        "y": 369.9,
+        "alt": 30.0,
+        "action": "QUÉT CAMERA"
+      }
+    ],
+    "brief": "Nhiệm vụ tùy chỉnh trên Đô Thị Kiểm Tra (6 mục tiêu)."
+  }
+}
